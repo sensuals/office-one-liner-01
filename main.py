@@ -1,12 +1,11 @@
 #!/usr/bin/env python3
-"""Write the single office one-liner to /output/entry.txt."""
+"""Write the single office one-liner (D7, R2 resubmit) to /output/entry.txt."""
 
 import os
 
 ENTRY = (
-    "At 4:59 I sent my boss 'report nearly done.' "
-    "He forwarded it to the client as the report. "
-    "The client replied, 'Great summary.'"
+    "My boss typed for four minutes about my deadline extension. "
+    "The message was 'ok'."
 )
 
 
