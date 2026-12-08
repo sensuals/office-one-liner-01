@@ -4,7 +4,7 @@
 import os
 
 ENTRY = (
-    "I sent my boss a progress update saying the report was nearly done. "
+    "At 4:59 I sent my boss 'report nearly done.' "
     "He forwarded it to the client as the report. "
     "The client replied, 'Great summary.'"
 )
